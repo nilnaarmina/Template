@@ -13,6 +13,7 @@ Template sederhana untuk aplikasi dengan authentication (login/register) dan das
 - ✅ Supabase Storage untuk upload foto
 - ✅ Prisma ORM
 - ✅ Tailwind CSS + shadcn/ui components
+- ✅ AI Assistant dengan Groq (floating chat widget)
 
 ## Tech Stack
 
@@ -25,6 +26,7 @@ Template sederhana untuk aplikasi dengan authentication (login/register) dan das
 - **bcryptjs** - Password hashing
 - **jose** - JWT session management
 - **Zod** - Schema validation
+- **Groq AI** - AI assistant powered by Llama 3.3
 
 ## Quick Start
 
@@ -73,6 +75,9 @@ SUPABASE_SERVICE_ROLE_KEY="your-service-role-key"
 NODE_ENV="development"
 SESSION_SECRET="your-super-secret-key-min-32-characters"
 REGISTRATION_TOKEN="your-registration-token"
+
+# Groq AI (dari https://console.groq.com/)
+GROQ_API_KEY="your-groq-api-key-here"
 ```
 
 **Generate SESSION_SECRET:**
@@ -383,6 +388,7 @@ bunx prisma generate
 **Feature Guides:**
 - [docs/USER_MANAGEMENT_GUIDE.md](./docs/USER_MANAGEMENT_GUIDE.md) - User management
 - [docs/PHOTO_UPLOAD_GUIDE.md](./docs/PHOTO_UPLOAD_GUIDE.md) - Photo upload guide
+- [docs/AI_ASSISTANT_GUIDE.md](./docs/AI_ASSISTANT_GUIDE.md) - AI Assistant setup & usage
 - [docs/PROJECT_STRUCTURE.md](./docs/PROJECT_STRUCTURE.md) - Project structure
 - [docs/DATABASE_BEST_PRACTICES.md](./docs/DATABASE_BEST_PRACTICES.md) - Database best practices
 - [docs/FAQ.md](./docs/FAQ.md) - Frequently asked questions
